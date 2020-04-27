@@ -1,3 +1,1 @@
-Užduotis:
-
-![](https://imgur.com/KC8yluT)
+![](https://imgur.com/KC8yluT.png)
